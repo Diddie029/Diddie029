@@ -1,5 +1,5 @@
 # 💫 About Me:
--  IT Nugget.
+-  Tech Nugget.
 -  It's all about Tech/Dev
 -  DevOPs
  
