@@ -67,7 +67,6 @@ An Angular and Firebase media-gallery project focused on cloud uploads and hosti
 
 ## 🐍 Contribution Snake
 
-The animation uses GitHub's standard contribution colors: lighter squares mean fewer contributions and darker green squares mean more.
 
 ![Animated snake over my GitHub contribution graph](https://raw.githubusercontent.com/Diddie029/Diddie029/output/github-contribution-grid-snake.svg)
 
