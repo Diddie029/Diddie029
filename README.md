@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm Kiprotich Sawe 👋
+<h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kiprotich+Sawe+%F0%9F%91%8B" alt="Hi, I'm Kiprotich Sawe" />
+</h1>
 
 **Developer exploring DevOps and building practical web apps, APIs, and tools.**
 
