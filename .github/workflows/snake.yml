@@ -17,12 +17,12 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate snake animation with GitHub's default palette
+      - name: Generate decorative green snake animation
         uses: Platane/snk@v3
         with:
           github_user_name: Diddie029
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github
+            dist/github-contribution-grid-snake.svg?color_dots=%23e6f4ea,%239be9a8,%2340c463,%2330a14e,%23216e39
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
