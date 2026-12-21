@@ -67,8 +67,9 @@ An Angular and Firebase media-gallery project focused on cloud uploads and hosti
 
 ## 🐍 Contribution Snake
 
+![Decorative snake animation with green-tinted cells; colors do not indicate actual contributions](https://raw.githubusercontent.com/Diddie029/Diddie029/output/github-contribution-grid-snake.svg)
 
-![Animated snake over my GitHub contribution graph](https://raw.githubusercontent.com/Diddie029/Diddie029/output/github-contribution-grid-snake.svg)
+*The green color for days without contributions is decorative; it does not change or represent your GitHub contribution history.*
 
 ### ✍️ Random Dev Quote
 
